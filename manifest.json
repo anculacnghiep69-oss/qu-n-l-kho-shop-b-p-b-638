@@ -1,0 +1,19 @@
+{
+  "name": "Quản Lý Kho Búp Bê 638 NCT",
+  "short_name": "Búp Bê 638",
+  "description": "Ứng dụng quản lý kho phụ kiện búp bê và ảnh đơn hàng shop Búp Bê 638 NCT",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff5f8",
+  "theme_color": "#ec4899",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
